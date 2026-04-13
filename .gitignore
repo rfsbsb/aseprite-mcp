@@ -1,0 +1,38 @@
+# Build output
+/build/
+
+# Go binaries and test artifacts
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Go module cache and vendor
+vendor/
+
+# Test coverage
+coverage.html
+coverage.out
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Environment / secrets
+.env
+.env.*
+*.env
+
+# Temporary files written by the MCP server at runtime
+/tmp/
